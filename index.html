@@ -13,6 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="new-features.css" />
 </head>
 
 <body>
@@ -36,6 +37,22 @@
         <a href="#testimonial">Reviews</a>
         <a href="#contact">Contact</a>
       </nav>
+      <div class="header-actions">
+        <button id="cartBtn" class="cart-button" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span id="cartCount" class="cart-count">0</span>
+        </button>
+        <button id="authBtn" class="auth-button" aria-label="Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="20" height="20">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+      </div>
       <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
         <span></span>
         <span></span>
@@ -121,6 +138,14 @@
           <h2>Top picks from our kitchen</h2>
           <p>Explore the best of Bite Nation across burgers, fries, pizza, chicken, drinks and sweets.</p>
         </div>
+        
+        <!-- Food Search Bar -->
+        <div class="food-search-container">
+          <input type="text" id="foodSearchInput" class="food-search-input" placeholder="Search menu items..." />
+          <button id="searchClear" class="search-clear-btn" aria-label="Clear search">×</button>
+          <div id="resultCount" class="result-count"></div>
+        </div>
+
         <div class="menu-filter" id="menuFilter">
           <button class="filter-button active" data-filter="all">All</button>
           <button class="filter-button" data-filter="burgers">Burgers</button>
@@ -131,70 +156,106 @@
           <button class="filter-button" data-filter="desserts">Desserts</button>
         </div>
         <div class="menu-grid" id="menuGrid">
-          <article class="menu-card" data-category="burgers">
+          <article class="menu-card" data-category="burgers" data-id="burger-1">
             <img src="images/pexels-alla-zhuk-86841533-10153085.jpg" alt="Bite Nation Signature Burger"  />
             <div class="menu-card-body">
               <h3>Nation Burger</h3>
               <p>Double beef, smoked cheddar, crispy onion, signature sauce.</p>
               <div class="menu-card-footer">
-                <span class="price">KSH 1,250</span>
+                <span class="price">1250</span>
                 <span class="rating">★★★★☆</span>
               </div>
+              <div class="quantity-selector">
+                <button class="qty-btn qty-minus">−</button>
+                <input type="number" class="qty-input" value="1" min="1" />
+                <button class="qty-btn qty-plus">+</button>
+              </div>
+              <button class="button button-primary add-to-cart-btn" data-product-id="burger-1" data-product-name="Nation Burger" data-product-price="1250">Add to Cart</button>
             </div>
           </article>
-          <article class="menu-card" data-category="fries">
+          <article class="menu-card" data-category="fries" data-id="fries-1">
             <img src="images/pexels-jonathan-reynaga-861774-17429243.jpg" alt="Crispy fries" />
             <div class="menu-card-body">
               <h3>Spicy Street Fries</h3>
               <p>Golden fries tossed with chili lime seasoning and garlic aioli.</p>
-
               <div class="menu-card-footer">
-                <span class="price">KSH 450</span>
+                <span class="price">450</span>
                 <span class="rating">★★★★☆</span>
               </div>
+              <div class="quantity-selector">
+                <button class="qty-btn qty-minus">−</button>
+                <input type="number" class="qty-input" value="1" min="1" />
+                <button class="qty-btn qty-plus">+</button>
+              </div>
+              <button class="button button-primary add-to-cart-btn" data-product-id="fries-1" data-product-name="Spicy Street Fries" data-product-price="450">Add to Cart</button>
             </div>
           </article>
-          <article class="menu-card" data-category="pizza">
+          <article class="menu-card" data-category="pizza" data-id="pizza-1">
             <img src="images/banner-2.jpg" alt="Gourmet pizza"  />
             <div class="menu-card-body">
               <h3>City Slice Pizza</h3>
               <p>Fiery pepperoni, mozzarella, roasted peppers, and onion jam.</p>
               <div class="menu-card-footer">
-                <span class="price">KSH 1,100</span>
+                <span class="price">1100</span>
                 <span class="rating">★★★★★</span>
               </div>
+              <div class="quantity-selector">
+                <button class="qty-btn qty-minus">−</button>
+                <input type="number" class="qty-input" value="1" min="1" />
+                <button class="qty-btn qty-plus">+</button>
+              </div>
+              <button class="button button-primary add-to-cart-btn" data-product-id="pizza-1" data-product-name="City Slice Pizza" data-product-price="1100">Add to Cart</button>
             </div>
           </article>
-          <article class="menu-card" data-category="chicken">
+          <article class="menu-card" data-category="chicken" data-id="chicken-1">
             <img src="images/food-menu-3.png" alt="Crispy chicken"  />
             <div class="menu-card-body">
-              <h3>Urban Crispy Chicken</h3>              <p>Buttermilk chicken, smokey slaw, and honey mustard glaze.</p>
+              <h3>Urban Crispy Chicken</h3>
+              <p>Buttermilk chicken, smokey slaw, and honey mustard glaze.</p>
               <div class="menu-card-footer">
-                <span class="price">KSH 1,050</span>
+                <span class="price">1050</span>
                 <span class="rating">★★★★☆</span>
               </div>
+              <div class="quantity-selector">
+                <button class="qty-btn qty-minus">−</button>
+                <input type="number" class="qty-input" value="1" min="1" />
+                <button class="qty-btn qty-plus">+</button>
+              </div>
+              <button class="button button-primary add-to-cart-btn" data-product-id="chicken-1" data-product-name="Urban Crispy Chicken" data-product-price="1050">Add to Cart</button>
             </div>
           </article>
-          <article class="menu-card" data-category="drinks">
+          <article class="menu-card" data-category="drinks" data-id="drink-1">
             <img src="images/pexels-tiago-morheto-1937330012-29095931.jpg" alt="Refreshing drink" />
             <div class="menu-card-body">
               <h3>Chill Citrus Soda</h3>
               <p>Bright tropical fizz with a fresh mint finish.</p>
               <div class="menu-card-footer">
-                <span class="price">KSH 320</span>
+                <span class="price">320</span>
                 <span class="rating">★★★★☆</span>
               </div>
+              <div class="quantity-selector">
+                <button class="qty-btn qty-minus">−</button>
+                <input type="number" class="qty-input" value="1" min="1" />
+                <button class="qty-btn qty-plus">+</button>
+              </div>
+              <button class="button button-primary add-to-cart-btn" data-product-id="drink-1" data-product-name="Chill Citrus Soda" data-product-price="320">Add to Cart</button>
             </div>
           </article>
-          <article class="menu-card" data-category="desserts">
+          <article class="menu-card" data-category="desserts" data-id="dessert-1">
             <img src="images/pexels-aurangzeb-ali-154795116-14309255.jpg" alt="Dessert treat" />
             <div class="menu-card-body">
               <h3>Cocoa Lava Bite</h3>
               <p>Warm chocolate cake with salted caramel drizzle.</p>
               <div class="menu-card-footer">
-                <span class="price">KSH 530</span>
+                <span class="price">530</span>
                 <span class="rating">★★★★★</span>
               </div>
+              <div class="quantity-selector">
+                <button class="qty-btn qty-minus">−</button>
+                <input type="number" class="qty-input" value="1" min="1" />
+                <button class="qty-btn qty-plus">+</button>
+              </div>
+              <button class="button button-primary add-to-cart-btn" data-product-id="dessert-1" data-product-name="Cocoa Lava Bite" data-product-price="530">Add to Cart</button>
             </div>
           </article>
         </div>
@@ -323,10 +384,10 @@
           <h2>Food moments built for sharing</h2>
         </div>
         <div class="gallery-grid">
-          <div class="gallery-item"><img src="images/pexels-eden-fc-620771246-36027860.jpg" alt="Bite Nation burger" data-source="https://www.pexels.com/photo/close-up-of-cheeseburger-15344187/" /></div>
-          <div class="gallery-item"><img src="images/pexels-jonathan-valdes-286676880-35017345.jpg" alt="Premium pizza" data-source="https://www.pexels.com/photo/mouthwatering-pizza-in-close-up-shot-5903178/" /></div>
-          <div class="gallery-item"><img src="images/pexels-jesus-carlon-2148935388-32421783.jpg" alt="Crispy fries" data-source="https://www.pexels.com/photo/a-plate-of-fried-chicken-and-french-fries-12118980/" /></div>
-          <div class="gallery-item"><img src="images/pexels-dickydikiw-32972519.jpg" alt="Refreshing drink" data-source="https://www.pexels.com/photo/delicious-milkshakes-with-whipped-cream-topping-34711204/" /></div>
+          <div class="gallery-item"><img src="images/pexels-eden-fc-620771246-36027860.jpg" alt="Bite Nation burger"  /></div>
+          <div class="gallery-item"><img src="images/pexels-jonathan-valdes-286676880-35017345.jpg" alt="Premium pizza"  /></div>
+          <div class="gallery-item"><img src="images/pexels-jesus-carlon-2148935388-32421783.jpg" alt="Crispy fries"  /></div>
+          <div class="gallery-item"><img src="images/pexels-dickydikiw-32972519.jpg" alt="Refreshing drink" /></div>
         </div>
       </div>
     </section>
@@ -386,6 +447,21 @@
   <button class="floating-order" id="floatingOrder">Order Now</button>
   <button class="live-chat" id="liveChat" aria-label="Live chat">Chat</button>
 
+  <!-- Firebase SDK (optional - replace with your Firebase config) -->
+  <!-- <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-storage.js"></script>
+  <script src="firebase-config.js"></script> -->
+
+  <!-- Core Application Modules -->
+  <script src="cart-manager.js"></script>
+  <script src="search-manager.js"></script>
+  <script src="auth-manager.js"></script>
+  <script src="mpesa-manager.js"></script>
+  <script src="order-tracking.js"></script>
+  <script src="admin-dashboard.js"></script>
+  <script src="database-manager.js"></script>
   <script src="script.js"></script>
 </body>
 
