@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Bite Nation - Nairobi's premier fine dining restaurant. Reserve your table for an unforgettable culinary experience with our signature dishes and warm hospitality." />
+  <title>Bite Nation | Fine Dining in Nairobi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-ring"></div>
+    <p>Loading Bite Nation...</p>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">
+        <span class="brand-mark">BN</span>
+        <span class="brand-text">Bite Nation</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#map">Location</a>
+        <a href="#why">Why Us</a>
+        <a href="#testimonial">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#map">Location</a>
+    <a href="#why">Why Us</a>
+    <a href="#testimonial">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <section id="hero" class="hero section-hero">
+      <div class="hero-glow"></div>
+      <div class="hero-particles" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Bite Nation • Nairobi</p>
+          <h1>BIG FLAVOR<br/>BIG EXPERIENCE</h1>
+          <p class="hero-text">Enjoy Nairobi’s freshest burgers, crispy fries, pizza, chicken, and refreshing drinks at Bite Nation.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Order Now</a>
+            <a class="button button-secondary" href="#menu">View Menu</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <strong>Delivery</strong>
+              <span>30 min max in Nairobi</span>
+            </div>
+            <div>
+              <strong>Open</strong>
+              <span>Daily 10:00 - 23:00</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card hero-card-large">
+            <div class="hero-card-image hero-burger-image">
+              <img src="images/about-banner.png" alt="Bite Nation Signature Burger"  />
+            </div>
+            <div class="hero-card-copy">
+              <div class="badge-floating">100% Fresh Taste Guaranteed</div>
+              <h2 class="label">Signature Bite</h2>
+              <p>Our chef-crafted burger with premium cheese, house sauce and twice-cooked fries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-about">
+      <div class="container split-grid">
+        <div class="section-copy">
+          <span class="section-label">About Bite Nation</span>
+          <h2>Modern fast food shaped by Nairobi energy</h2>
+          <p>Bite Nation is the premium fast-food spot for city dwellers who want fresh ingredients, speed, and bold
+            local flavor. Our menu is built for real cravings, with a polished urban vibe that celebrates Nairobi’s
+            dynamic street food culture.</p>
+          <ul class="about-highlights">
+            <li>Fresh locally sourced ingredients</li>
+            <li>Fast pick-up and delivery</li>
+            <li>Affordable gourmet favorites</li>
+            <li>Urban comfort in every bite</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="images/banner-3.jpg" alt="Bite Nation signature burger"  />
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section section-menu">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">Featured Menu</span>
+          <h2>Top picks from our kitchen</h2>
+          <p>Explore the best of Bite Nation across burgers, fries, pizza, chicken, drinks and sweets.</p>
+        </div>
+        <div class="menu-filter" id="menuFilter">
+          <button class="filter-button active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="burgers">Burgers</button>
+          <button class="filter-button" data-filter="fries">Fries</button>
+          <button class="filter-button" data-filter="pizza">Pizza</button>
+          <button class="filter-button" data-filter="chicken">Chicken</button>
+          <button class="filter-button" data-filter="drinks">Drinks</button>
+          <button class="filter-button" data-filter="desserts">Desserts</button>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-category="burgers">
+            <img src="images/pexels-alla-zhuk-86841533-10153085.jpg" alt="Bite Nation Signature Burger"  />
+            <div class="menu-card-body">
+              <h3>Nation Burger</h3>
+              <p>Double beef, smoked cheddar, crispy onion, signature sauce.</p>
+              <div class="menu-card-footer">
+                <span class="price">KSH 1,250</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+            </div>
+          </article>
+          <article class="menu-card" data-category="fries">
+            <img src="images/pexels-jonathan-reynaga-861774-17429243.jpg" alt="Crispy fries" />
+            <div class="menu-card-body">
+              <h3>Spicy Street Fries</h3>
+              <p>Golden fries tossed with chili lime seasoning and garlic aioli.</p>
+
+              <div class="menu-card-footer">
+                <span class="price">KSH 450</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+            </div>
+          </article>
+          <article class="menu-card" data-category="pizza">
+            <img src="images/banner-2.jpg" alt="Gourmet pizza"  />
+            <div class="menu-card-body">
+              <h3>City Slice Pizza</h3>
+              <p>Fiery pepperoni, mozzarella, roasted peppers, and onion jam.</p>
+              <div class="menu-card-footer">
+                <span class="price">KSH 1,100</span>
+                <span class="rating">★★★★★</span>
+              </div>
+            </div>
+          </article>
+          <article class="menu-card" data-category="chicken">
+            <img src="images/food-menu-3.png" alt="Crispy chicken"  />
+            <div class="menu-card-body">
+              <h3>Urban Crispy Chicken</h3>              <p>Buttermilk chicken, smokey slaw, and honey mustard glaze.</p>
+              <div class="menu-card-footer">
+                <span class="price">KSH 1,050</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+            </div>
+          </article>
+          <article class="menu-card" data-category="drinks">
+            <img src="images/pexels-tiago-morheto-1937330012-29095931.jpg" alt="Refreshing drink" />
+            <div class="menu-card-body">
+              <h3>Chill Citrus Soda</h3>
+              <p>Bright tropical fizz with a fresh mint finish.</p>
+              <div class="menu-card-footer">
+                <span class="price">KSH 320</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+            </div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <img src="images/pexels-aurangzeb-ali-154795116-14309255.jpg" alt="Dessert treat" />
+            <div class="menu-card-body">
+              <h3>Cocoa Lava Bite</h3>
+              <p>Warm chocolate cake with salted caramel drizzle.</p>
+              <div class="menu-card-footer">
+                <span class="price">KSH 530</span>
+                <span class="rating">★★★★★</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div style="text-align:center; margin-top:2rem;">
+          <a class="button button-secondary" href="menu.html">View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section section-why">
+      <div class="container split-grid">
+        <div class="why-visual">
+          <div class="why-image paint-splash">
+            <img src="images/pexels-ansar-muhammad-380085065-27626762.jpg" alt="" />
+          </div>
+        </div>
+        <div class="why-copy">
+          <span class="section-label">Why Choose Us</span>
+          <h2>Fresh, fast and built for Nairobi’s vibe</h2>
+          <ul class="why-list">
+            <li>Fresh ingredients</li>
+            <li>Hygienic preparation</li>
+            <li>Fast delivery</li>
+            <li>Affordable pricing</li>
+            <li>Trendy Nairobi atmosphere</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reservation" class="section section-reservation">
+      <div class="container">
+        <div class="reserve-grid glass-panel">
+          <div class="reserve-visual">
+            <img src="images/pexels-ansar-muhammad-380085065-27626762.jpg" alt="Restaurant interior" />
+          </div>
+          <div class="reserve-form">
+            <span class="section-label">Reserve Your Table</span>
+            <h2>Reserve Your Table</h2>
+            <p>Book your seat and enjoy the Bite Nation experience in the heart of Nairobi.</p>
+            <form id="reservationForm" class="reservation-form">
+              <input type="text" name="name" placeholder="Full name" required />
+              <input type="tel" name="phone" placeholder="Phone number" required />
+              <div class="row">
+                <input type="date" name="date" required />
+                <input type="time" name="time" required />
+              </div>
+              <select name="party_size" required>
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5+ guests</option>
+              </select>
+              <button class="button button-primary" type="submit">Reserve Your Seat</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="map" class="section section-map">
+      <div class="container split-grid map-grid">
+        <div class="map-panel glass-panel">
+          <span class="section-label">Live Nairobi Location</span>
+          <h2>Find us in the heart of Nairobi</h2>
+          <p>Drop into our flagship outlet for fast service, bold flavor and a premium city dining vibe.</p>
+          <ul class="location-details">
+            <li><strong>Address</strong><span>Junction Mall, Ngong Road, Nairobi</span></li>
+            <li><strong>Phone</strong><span>+254 700 123 456</span></li>
+            <li><strong>Hours</strong><span>Mon-Sun 10:00 - 23:00</span></li>
+          </ul>
+          <a class="button button-primary" href="https://www.google.com/maps/dir//Nairobi+City+Centre" target="_blank"
+            rel="noreferrer noopener">Get Directions</a>
+        </div>
+        <div class="map-frame glass-panel">
+          <div class="map-badge">Bite Nation</div>
+          <iframe src="https://maps.google.com/maps?q=Nairobi%20City%20Centre&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- consolidated Why section above; removed duplicate -->
+
+    <section class="section section-testimonials">
+      <div class="container">
+        <span class="section-label">Customer Reviews</span>
+        <h2>What Nairobi food fans are saying</h2>
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <p>"Bite Nation is my go-to after a long day in the city. The burger is juicy, the delivery is fast, and the
+              vibe is premium."</p>
+            <div class="testimonial-meta">
+              <strong>Faith M.</strong>
+              <span>Westlands</span>
+            </div>
+            <span class="star-rating">★★★★★</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"The spicy fries and chicken combo are perfect for late-night cravings. Great service and vibrant
+              flavor."</p>
+            <div class="testimonial-meta">
+              <strong>Kevin N.</strong>
+              <span>Ngong Road</span>
+            </div>
+            <span class="star-rating">★★★★☆</span>
+          </article>
+          <article class="testimonial-card">
+            <p>"Fresh, fast and affordable. I love how Bite Nation feels premium but still fits Nairobi’s street food
+              energy."</p>
+            <div class="testimonial-meta">
+              <strong>Sarah W.</strong>
+              <span>Kilimani</span>
+            </div>
+            <span class="star-rating">★★★★★</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gallery">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">Gallery</span>
+          <h2>Food moments built for sharing</h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="images/pexels-eden-fc-620771246-36027860.jpg" alt="Bite Nation burger" data-source="https://www.pexels.com/photo/close-up-of-cheeseburger-15344187/" /></div>
+          <div class="gallery-item"><img src="images/pexels-jonathan-valdes-286676880-35017345.jpg" alt="Premium pizza" data-source="https://www.pexels.com/photo/mouthwatering-pizza-in-close-up-shot-5903178/" /></div>
+          <div class="gallery-item"><img src="images/pexels-jesus-carlon-2148935388-32421783.jpg" alt="Crispy fries" data-source="https://www.pexels.com/photo/a-plate-of-fried-chicken-and-french-fries-12118980/" /></div>
+          <div class="gallery-item"><img src="images/pexels-dickydikiw-32972519.jpg" alt="Refreshing drink" data-source="https://www.pexels.com/photo/delicious-milkshakes-with-whipped-cream-topping-34711204/" /></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-order-cta">
+      <div class="container order-cta-panel glass-panel">
+        <div>
+          <span class="section-label">Order Online</span>
+          <h2>Get Bite Nation delivered to your door</h2>
+          <p>Choose your platform and enjoy premium fast food in minutes with Nairobi’s favorite delivery partners.</p>
+        </div>
+        <div class="partner-buttons">
+          <a class="button button-secondary" href="#" aria-label="Order with Uber Eats">Uber Eats</a>
+          <a class="button button-secondary" href="#" aria-label="Order with Glovo">Glovo</a>
+          <a class="button button-secondary" href="#" aria-label="Order with Jumia Food">Jumia Food</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-contact">
+      <div class="container contact-grid glass-panel">
+        <div>
+          <span class="section-label">Contact</span>
+          <h2>Stay in touch with Bite Nation</h2>
+          <p>Subscribe for menu drops, offers and fresh updates from Nairobi’s urban fast-food hub.</p>
+        </div>
+        <form class="newsletter-form" action="#">
+          <input type="text" placeholder="Full name" aria-label="Full name" required />
+          <input type="password" placeholder="Password" aria-label="Password" required />
+          <input type="email" placeholder="Email address" aria-label="Email address" required/>
+          <button class="button button-primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand-footer" href="#hero">Bite Nation</a>
+        <p>Urban fast food built for Nairobi city life.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#map">Location</a>
+        <a href="#contact">Newsletter</a>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Bite Nation. All rights reserved.</p>
+  </footer>
+
+  <button class="floating-order" id="floatingOrder">Order Now</button>
+  <button class="live-chat" id="liveChat" aria-label="Live chat">Chat</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <rect width="100%" height="100%" fill="#07121a" />
+  <g>
+    <rect x="60" y="80" width="720" height="520" rx="20" fill="url(#g)"/>
+  </g>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff8b38"/>
+      <stop offset="1" stop-color="#ff6b00"/>
+    </linearGradient>
+  </defs>
+  <text x="820" y="220" fill="#fff" font-size="36">Signature Burger</text>
+</svg>

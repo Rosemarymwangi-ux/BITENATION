@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#04121a"/>
+  <g>
+    <rect x="60" y="80" width="1080" height="560" rx="20" fill="#072233"/>
+    <text x="120" y="220" fill="#fff" font-size="36">Bite Nation Interior</text>
+  </g>
+</svg>
